@@ -1,0 +1,20 @@
+{
+  "name": "netscout-arbor-cypress-tests",
+  "version": "1.0.0",
+  "description": "End-to-end tests for Netscout-Arbor Swagger page using Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome",
+    "test:chrome-headed": "cypress run --browser chrome --headed"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "cypress": "^13.6.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
